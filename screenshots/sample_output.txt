@@ -1,0 +1,102 @@
+Enter monthly budget:
+>> Loaded 11 expense(s) from 'expenses.csv'.
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Enter amount:
+>> Error: Amount must be a number (example: 250).
+Enter amount:
+>> Error: Amount must be more than zero.
+Enter amount:
+>> Enter category:
+>> Error: Category must be one of: Food, Travel, Study, Fun, Other.
+Enter category:
+>> Enter note:
+>> Expense added.
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> No  Date        Amount    Category  Note
+1   2026-12-01  450       Food      Mess fee week 1
+2   2026-12-01  120       Travel    Bus pass top-up
+3   2026-12-02  200       Study     Notebooks and pens
+4   2026-12-02  80        Food      Tea and snacks
+5   2026-12-02  150       Fun       Movie ticket
+6   2026-12-03  60        Travel    Auto to college
+7   2026-12-03  250       Study     Python book
+8   2026-12-03  90        Food      Canteen lunch
+9   2026-12-04  40        Other     Phone recharge
+10  2026-12-04  100       Fun       Cricket turf share
+11  2026-12-04  70        Food      Dinner
+12  2026-12-04  300       Food      Extra thali
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Total spent : 1910
+Money left  : 1090
+Budget used : 63.67%
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Piggy is Okay: Keep an eye on it.
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Badges: First Step, Record Keeper, Smart Saver
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Pie chart saved as piggy_pie_chart.png
+
+===== SAVE THE PIGGY =====
+1. Add expense
+2. Show expenses
+3. Summary
+4. Piggy's mood
+5. My badges
+6. Pie chart
+0. Save and exit
+Enter your choice:
+>> Saved to expenses.csv. Bye!
